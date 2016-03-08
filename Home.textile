@@ -1,2 +1,3 @@
 
 "Linux":http://egaoneko.github.io/os/2015/05/24/linux-starter-guide-1.html
+"CNET":http://www.cnet.co.kr/
